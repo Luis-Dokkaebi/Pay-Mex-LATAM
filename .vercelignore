@@ -1,0 +1,7 @@
+# Not needed to build or serve the app.
+.claude
+.env*
+!.env.example
+.next
+node_modules
+coverage
